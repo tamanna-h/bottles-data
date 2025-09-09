@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price": 25.99,
+    "weight_g": 350,
+    "lifespan_years": 10,
+    "image": "https://via.placeholder.com/150?text=Hydro+Flask",
+    "hotColdSupport": true
+  },
+  {
+    "id": 2,
+    "name": "Nalgene Wide Mouth",
+    "capacity_ml": 1000,
+    "material": "Plastic",
+    "color": "Blue",
+    "price": 14.5,
+    "weight_g": 180,
+    "lifespan_years": 5,
+    "image": "https://via.placeholder.com/150?text=Nalgene",
+    "hotColdSupport": false
+  },
+  {
+    "id": 3,
+    "name": "CamelBak Eddy+",
+    "capacity_ml": 600,
+    "material": "Tritan Plastic",
+    "color": "Green",
+    "price": 18.75,
+    "weight_g": 200,
+    "lifespan_years": 6,
+    "image": "https://via.placeholder.com/150?text=CamelBak",
+    "hotColdSupport": false
+  },
+  {
+    "id": 4,
+    "name": "S'well Bottle",
+    "capacity_ml": 500,
+    "material": "Insulated Steel",
+    "color": "White Marble",
+    "price": 32.0,
+    "weight_g": 290,
+    "lifespan_years": 8,
+    "image": "https://via.placeholder.com/150?text=Swell",
+    "hotColdSupport": true
+  },
+  {
+    "id": 5,
+    "name": "Thermos Funtainer",
+    "capacity_ml": 470,
+    "material": "Stainless Steel",
+    "color": "Red",
+    "price": 22.4,
+    "weight_g": 250,
+    "lifespan_years": 7,
+    "image": "https://via.placeholder.com/150?text=Thermos",
+    "hotColdSupport": true
+  }
+]
